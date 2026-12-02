@@ -1,0 +1,41 @@
+﻿complaint_id,student_name,roll_number,department,category,description,priority,status,created_at,deadline,updated_at,resolution_notes
+CMP-000001,Aarav Sharma,26MVADSR0001,CSE,Academic,Projector is not working in the assigned classroom.,Low,Pending,2026-12-01T05:28:20,2026-11-25,2026-12-01T05:28:20,
+CMP-000002,Diya Reddy,26MVADSR0002,AIDS,Classroom,Laboratory computers need maintenance before the next practical session.,Medium,In Progress,2026-11-30T04:28:20,2026-11-26,2026-11-30T04:28:20,
+CMP-000003,Arjun Kumar,26MVADSR0003,ECE,Laboratory,Hostel washroom cleaning schedule is not being followed.,High,Resolved,2026-11-29T03:28:20,2026-11-27,2026-11-30T03:28:20,Issue addressed by the concerned team.
+CMP-000004,Meera Patel,26MVADSR0004,EEE,Hostel,Canteen drinking water facility requires attention.,Critical,Rejected,2026-11-28T02:28:20,2026-11-28,2026-11-28T02:28:20,
+CMP-000005,Ishaan Rao,26MVADSR0005,Mechanical,Sanitation,College bus route timing is inconsistent during morning hours.,Low,Pending,2026-11-27T01:28:20,2026-11-29,2026-11-27T01:28:20,
+CMP-000006,Ananya Das,26MVADSR0006,Civil,Canteen,Classroom fans and lights need repair.,Medium,In Progress,2026-11-26T00:28:20,2026-11-30,2026-11-26T00:28:20,
+CMP-000007,Rohan Verma,26MVADSR0007,CSE,Transportation,Request for clarification about an academic timetable entry.,High,Resolved,2026-11-24T23:28:20,2026-12-01,2026-11-25T23:28:20,Issue addressed by the concerned team.
+CMP-000008,Sana Khan,26MVADSR0008,AIDS,Electricity,Campus walkway requires maintenance for safe access.,Critical,Rejected,2026-11-23T22:28:20,2026-12-02,2026-11-23T22:28:20,
+CMP-000009,Kiran Naidu,26MVADSR0009,ECE,Infrastructure,Library seating area needs additional lighting.,Low,Pending,2026-11-23T05:28:20,2026-12-03,2026-11-23T05:28:20,
+CMP-000010,Priya Singh,26MVADSR0010,EEE,Other,Laboratory equipment calibration is overdue.,Medium,In Progress,2026-11-22T04:28:20,2026-12-04,2026-11-22T04:28:20,
+CMP-000011,Aarav Sharma,26MVADSR0011,Mechanical,Academic,Projector is not working in the assigned classroom.,High,Resolved,2026-11-21T03:28:20,2026-12-05,2026-11-22T03:28:20,Issue addressed by the concerned team.
+CMP-000012,Diya Reddy,26MVADSR0012,Civil,Classroom,Laboratory computers need maintenance before the next practical session.,Critical,Rejected,2026-11-20T02:28:20,2026-12-06,2026-11-20T02:28:20,
+CMP-000013,Arjun Kumar,26MVADSR0013,CSE,Laboratory,Hostel washroom cleaning schedule is not being followed.,Low,Pending,2026-11-19T01:28:20,2026-12-07,2026-11-19T01:28:20,
+CMP-000014,Meera Patel,26MVADSR0014,AIDS,Hostel,Canteen drinking water facility requires attention.,Medium,In Progress,2026-11-18T00:28:20,2026-12-08,2026-11-18T00:28:20,
+CMP-000015,Ishaan Rao,26MVADSR0015,ECE,Sanitation,College bus route timing is inconsistent during morning hours.,High,Resolved,2026-11-16T23:28:20,2026-12-09,2026-11-17T23:28:20,Issue addressed by the concerned team.
+CMP-000016,Ananya Das,26MVADSR0016,EEE,Canteen,Classroom fans and lights need repair.,Critical,Rejected,2026-11-15T22:28:20,2026-11-25,2026-11-15T22:28:20,
+CMP-000017,Rohan Verma,26MVADSR0017,Mechanical,Transportation,Request for clarification about an academic timetable entry.,Low,Pending,2026-11-15T05:28:20,2026-11-26,2026-11-15T05:28:20,
+CMP-000018,Sana Khan,26MVADSR0018,Civil,Electricity,Campus walkway requires maintenance for safe access.,Medium,In Progress,2026-11-14T04:28:20,2026-11-27,2026-11-14T04:28:20,
+CMP-000019,Kiran Naidu,26MVADSR0019,CSE,Infrastructure,Library seating area needs additional lighting.,High,Resolved,2026-11-13T03:28:20,2026-11-28,2026-11-14T03:28:20,Issue addressed by the concerned team.
+CMP-000020,Priya Singh,26MVADSR0020,AIDS,Other,Laboratory equipment calibration is overdue.,Critical,Rejected,2026-11-12T02:28:20,2026-11-29,2026-11-12T02:28:20,
+CMP-000021,Aarav Sharma,26MVADSR0021,ECE,Academic,Projector is not working in the assigned classroom.,Low,Pending,2026-11-11T01:28:20,2026-11-30,2026-11-11T01:28:20,
+CMP-000022,Diya Reddy,26MVADSR0022,EEE,Classroom,Laboratory computers need maintenance before the next practical session.,Medium,In Progress,2026-11-10T00:28:20,2026-12-01,2026-11-10T00:28:20,
+CMP-000023,Arjun Kumar,26MVADSR0023,Mechanical,Laboratory,Hostel washroom cleaning schedule is not being followed.,High,Resolved,2026-11-08T23:28:20,2026-12-02,2026-11-09T23:28:20,Issue addressed by the concerned team.
+CMP-000024,Meera Patel,26MVADSR0024,Civil,Hostel,Canteen drinking water facility requires attention.,Critical,Rejected,2026-11-07T22:28:20,2026-12-03,2026-11-07T22:28:20,
+CMP-000025,Ishaan Rao,26MVADSR0025,CSE,Sanitation,College bus route timing is inconsistent during morning hours.,Low,Pending,2026-12-01T05:28:20,2026-12-04,2026-12-01T05:28:20,
+CMP-000026,Ananya Das,26MVADSR0026,AIDS,Canteen,Classroom fans and lights need repair.,Medium,In Progress,2026-11-30T04:28:20,2026-12-05,2026-11-30T04:28:20,
+CMP-000027,Rohan Verma,26MVADSR0027,ECE,Transportation,Request for clarification about an academic timetable entry.,High,Resolved,2026-11-29T03:28:20,2026-12-06,2026-11-30T03:28:20,Issue addressed by the concerned team.
+CMP-000028,Sana Khan,26MVADSR0028,EEE,Electricity,Campus walkway requires maintenance for safe access.,Critical,Rejected,2026-11-28T02:28:20,2026-12-07,2026-11-28T02:28:20,
+CMP-000029,Kiran Naidu,26MVADSR0029,Mechanical,Infrastructure,Library seating area needs additional lighting.,Low,Pending,2026-11-27T01:28:20,2026-12-08,2026-11-27T01:28:20,
+CMP-000030,Priya Singh,26MVADSR0030,Civil,Other,Laboratory equipment calibration is overdue.,Medium,In Progress,2026-11-26T00:28:20,2026-12-09,2026-11-26T00:28:20,
+CMP-000031,Aarav Sharma,26MVADSR0031,CSE,Academic,Projector is not working in the assigned classroom.,High,Resolved,2026-11-24T23:28:20,2026-11-25,2026-11-25T23:28:20,Issue addressed by the concerned team.
+CMP-000032,Diya Reddy,26MVADSR0032,AIDS,Classroom,Laboratory computers need maintenance before the next practical session.,Critical,Rejected,2026-11-23T22:28:20,2026-11-26,2026-11-23T22:28:20,
+CMP-000033,Arjun Kumar,26MVADSR0033,ECE,Laboratory,Hostel washroom cleaning schedule is not being followed.,Low,Pending,2026-11-23T05:28:20,2026-11-27,2026-11-23T05:28:20,
+CMP-000034,Meera Patel,26MVADSR0034,EEE,Hostel,Canteen drinking water facility requires attention.,Medium,In Progress,2026-11-22T04:28:20,2026-11-28,2026-11-22T04:28:20,
+CMP-000035,Ishaan Rao,26MVADSR0035,Mechanical,Sanitation,College bus route timing is inconsistent during morning hours.,High,Resolved,2026-11-21T03:28:20,2026-11-29,2026-11-22T03:28:20,Issue addressed by the concerned team.
+CMP-000036,Ananya Das,26MVADSR0036,Civil,Canteen,Classroom fans and lights need repair.,Critical,Rejected,2026-11-20T02:28:20,2026-11-30,2026-11-20T02:28:20,
+CMP-000037,Rohan Verma,26MVADSR0037,CSE,Transportation,Request for clarification about an academic timetable entry.,Low,Pending,2026-11-19T01:28:20,2026-12-01,2026-11-19T01:28:20,
+CMP-000038,Sana Khan,26MVADSR0038,AIDS,Electricity,Campus walkway requires maintenance for safe access.,Medium,In Progress,2026-11-18T00:28:20,2026-12-02,2026-11-18T00:28:20,
+CMP-000039,Kiran Naidu,26MVADSR0039,ECE,Infrastructure,Library seating area needs additional lighting.,High,Resolved,2026-11-16T23:28:20,2026-12-03,2026-11-17T23:28:20,Issue addressed by the concerned team.
+CMP-000040,Priya Singh,26MVADSR0040,EEE,Other,Laboratory equipment calibration is overdue.,Critical,Rejected,2026-11-15T22:28:20,2026-12-04,2026-11-15T22:28:20,
